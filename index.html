@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frog Kaboom: Pond Blast, a family arcade game by Bluigi</title>
+<meta name="description" content="Drop bombs, dodge blasts and recruit a team of 17 frog heroes across 9 worlds. A free, offline-friendly Android game for the whole family, coming to Google Play.">
+<link rel="canonical" href="https://bluigi.ro/">
+<link rel="icon" href="frog-kaboom-icon.png">
+<meta name="theme-color" content="#0e3a33">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bluigi.ro/">
+<meta property="og:title" content="Frog Kaboom: Pond Blast">
+<meta property="og:description" content="Drop bombs, dodge blasts and recruit a team of frog heroes across 9 worlds.">
+<meta property="og:image" content="https://bluigi.ro/frog-kaboom-feature.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a class="brand" href="#main">Bluigi</a>
+  <nav aria-label="Main">
+    <a href="#heroes">Heroes</a>
+    <a href="#worlds">Worlds</a>
+    <a href="#parents">For parents</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="pond">
+    <div class="wrap pond-grid">
+      <div class="intro">
+        <h1><span class="logo">Frog Kaboom</span> <span class="sub">Pond Blast</span></h1>
+        <p class="lead">Drop bombs, break crates and recruit a team of frog heroes across 9 worlds.</p>
+        <p class="soon">Coming soon to Google Play for Android</p>
+        <p><a class="button" href="#trailer">Watch the trailer</a></p>
+      </div>
+      <div class="play">
+        <div id="board" class="board" role="grid" aria-label="Mini game: find the frogs hidden in the crates"></div>
+        <p id="status" class="status" role="status">Tap the grass to drop a bomb. Five frogs are hiding in the crates.</p>
+        <noscript><img src="img/shot-play.webp" alt="A match in Green Meadow"></noscript>
+      </div>
+    </div>
+  </section>
+
+  <section id="trailer" class="trailer">
+    <div class="wrap">
+      <h2>See it in action</h2>
+      <video controls playsinline preload="none" poster="img/trailer.webp" width="1280" height="720">
+        <source src="trailer.mp4" type="video/mp4">
+      </video>
+      <p>Real matches from the game, with sound. Some of the big cartoon blasts were added for the trailer.</p>
+    </div>
+  </section>
+
+  <section id="heroes" class="heroes">
+    <div class="wrap">
+      <h2>17 heroes, each with their own walk</h2>
+      <p class="lead">You start as the brave Frog. Thirteen more join as you play, and three are optional purchases.</p>
+      <h3>Join along the trail</h3>
+      <ul class="lineup">
+        <li><img src="img/frog.webp" alt="" loading="lazy"><b>Frog</b><span>With you from the start</span></li>
+        <li><img src="img/bolt.webp" alt="" loading="lazy"><b>Bolt</b><span>3 map clears</span></li>
+        <li><img src="img/storm_ninja.webp" alt="" loading="lazy"><b>Storm Ninja</b><span>6 map clears</span></li>
+        <li><img src="img/night_guardian.webp" alt="" loading="lazy"><b>Night Guardian</b><span>9 map clears</span></li>
+        <li><img src="img/comet_knight.webp" alt="" loading="lazy"><b>Comet Knight</b><span>12 map clears</span></li>
+        <li><img src="img/service_bot.webp" alt="" loading="lazy"><b>Pond Mech</b><span>18 map clears</span></li>
+      </ul>
+      <h3>Legends you earn</h3>
+      <ul class="lineup">
+        <li><img src="img/moss.webp" alt="" loading="lazy"><b>Master Moss</b><span>Clear map 9 on Normal</span></li>
+        <li><img src="img/super_frog.webp" alt="" loading="lazy"><b>Super Frog</b><span>Clear map 9 on Hard</span></li>
+        <li><img src="img/prism.webp" alt="" loading="lazy"><b>Prism Frog</b><span>Collect all 12 story cards</span></li>
+        <li><img src="img/professor.webp" alt="" loading="lazy"><b>Professor Puddle</b><span>Win 5 times with 3 heroes</span></li>
+        <li><img src="img/bubbles.webp" alt="" loading="lazy"><b>Bubbles the Tadpole</b><span>Finish 7 daily goals</span></li>
+        <li><img src="img/sir.webp" alt="" loading="lazy"><b>Sir Croaksalot</b><span>Clear any map on Hard</span></li>
+        <li><img src="img/pebble.webp" alt="" loading="lazy"><b>Pebble</b><span>Collect 15 stars</span></li>
+        <li><img src="img/peep.webp" alt="" loading="lazy"><b>Peep</b><span>Earn 3 victory moves</span></li>
+      </ul>
+      <h3>Optional extras on Google Play</h3>
+      <ul class="lineup">
+        <li><img src="img/shadow_hunter.webp" alt="" loading="lazy"><b>Shadow Hunter</b><span>One-time purchase</span></li>
+        <li><img src="img/aura_fighter.webp" alt="" loading="lazy"><b>Aura Fighter</b><span>One-time purchase</span></li>
+        <li><img src="img/spirit_blade.webp" alt="" loading="lazy"><b>Spirit Blade</b><span>One-time purchase</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="worlds" class="worlds" style="--w:#1f4a3f">
+    <div class="wrap">
+      <h2>Nine worlds, nine boss duels</h2>
+      <p class="lead">Every world ends in a duel with its own guardian. Pick one to look around.</p>
+      <div class="atlas">
+        <div class="path" role="group" aria-label="Choose a world">
+          <button type="button" data-n="1" data-c="#1f4a3f" data-name="Green Meadow" aria-pressed="true"><i>1</i><span><b>Green Meadow</b> Briar</span></button>
+          <button type="button" data-n="2" data-c="#1d4a73" data-name="Crystal Ice" aria-pressed="false"><i>2</i><span><b>Crystal Ice</b> Rime</span></button>
+          <button type="button" data-n="3" data-c="#3a271c" data-name="Deep Earth" aria-pressed="false"><i>3</i><span><b>Deep Earth</b> Golem</span></button>
+          <button type="button" data-n="4" data-c="#6e2f22" data-name="Sunset Desert" aria-pressed="false"><i>4</i><span><b>Sunset Desert</b> Dune</span></button>
+          <button type="button" data-n="5" data-c="#4d1518" data-name="Lava Fields" aria-pressed="false"><i>5</i><span><b>Lava Fields</b> Cinder</span></button>
+          <button type="button" data-n="6" data-c="#3f4590" data-name="Cloud Kingdom" aria-pressed="false"><i>6</i><span><b>Cloud Kingdom</b> Gale</span></button>
+          <button type="button" data-n="7" data-c="#141a4a" data-name="Outer Space" aria-pressed="false"><i>7</i><span><b>Outer Space</b> Pulsar</span></button>
+          <button type="button" data-n="8" data-c="#0f4d55" data-name="Ship Wreckage" aria-pressed="false"><i>8</i><span><b>Ship Wreckage</b> Reef</span></button>
+          <button type="button" data-n="9" data-c="#33145c" data-name="Interstellar" aria-pressed="false"><i>9</i><span><b>Interstellar</b> Nova</span></button>
+        </div>
+        <img id="world" src="img/world-1.webp" width="1120" height="630" alt="The Green Meadow map screen in Frog Kaboom" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="wrap story-grid">
+      <div>
+        <h2>The Moon Lily story</h2>
+        <p>A picture-book story runs through all nine lands. Each new friend gives you a keepsake, and together they make a set of 12 story cards.</p>
+        <p>Between matches, the Frog Garage has five glowing skins, gadgets to wear and 8 skills to upgrade. The Pond Journal keeps your daily gift safe: miss a day and it stays put.</p>
+      </div>
+      <img src="img/shot-cards.webp" width="1200" height="675" loading="lazy" alt="The 12 story cards in the Frog Garage, from Shooting Star to Lily Crown">
+    </div>
+  </section>
+
+  <section id="parents" class="parents">
+    <div class="wrap">
+      <h2>For parents</h2>
+      <p class="lead">The whole game can be finished for free. This is how it treats your family.</p>
+      <dl class="facts">
+        <div><dt>Rating</dt><dd>PEGI 3 and ESRB Everyone. The cartoon blasts have no blood.</dd></div>
+        <div><dt>Offline play</dt><dd>No account and no internet needed. Progress stays on your device.</dd></div>
+        <div><dt>Strangers</dt><dd>There is no chat, and players can't post anything.</dd></div>
+        <div><dt>Ads</dt><dd>A video plays only if the player chooses it, for an extra life or double gold. Under-18s never get personalised ads.</dd></div>
+        <div><dt>Purchases</dt><dd>One-time and optional, behind a grown-up check. No loot boxes, paid currency or subscriptions.</dd></div>
+        <div><dt>Difficulty</dt><dd>Easy for little players, Normal, and Hard for blast masters.</dd></div>
+      </dl>
+      <p><a href="privacy-policy.html">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About Bluigi</h2>
+      <p class="lead">Bluigi is an independent game studio from Bucharest, Romania. Questions about the game? Write to <a href="mailto:contact@bluigi.ro">contact@bluigi.ro</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 Bluigi. <a href="privacy-policy.html">Privacy policy</a> <a href="legal.html">Legal notice</a></footer>
+<script src="site.js"></script>
+</body>
+</html>
