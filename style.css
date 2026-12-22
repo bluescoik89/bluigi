@@ -72,6 +72,18 @@ h1 span { display:block; }
 .story img { border-radius:18px; border:8px solid #0a0e1f; }
 
 .parents { background:#fff3cf; }
+
+/* Home by Dark */
+.dusk { background:linear-gradient(#1b1a3a, #4a4585); color:#fff; }
+main > .dusk:first-child { padding-top:clamp(120px, 14vw, 150px); }
+.logo-dusk { font-size:clamp(3.2rem, 7.4vw, 5.8rem); color:#fff6e6; text-shadow:.045em .045em 0 #ff8a75; }
+.phone { width:min(340px, 100%); aspect-ratio:9/16; border-radius:28px; border:8px solid #0f0e24; background:#0f0e24; margin-inline:auto; }
+.snowlight { background:#e6dff7; } .lamplight { background:#fff6e6; }
+.shots { list-style:none; margin:32px 0 0; padding:0; display:grid; grid-template-columns:repeat(6, minmax(0, 1fr)); gap:16px; }
+.shots img { width:100%; border-radius:14px; }
+.also-grid { display:grid; grid-template-columns:minmax(0, 7fr) minmax(0, 5fr); gap:clamp(28px, 5vw, 64px); align-items:center; }
+.also img { border-radius:18px; }
+.reading { max-width:720px; padding:40px 0; } .reading h1 { font-size:2.2rem; line-height:1.1; } .reading h2 { font-size:1.4rem; margin-top:1.8em; }
 .facts { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:30px 44px; margin:36px 0; }
 .facts dt { font-weight:800; font-size:1.15rem; } .facts dd { margin:4px 0 0; }
 .legal { display:grid; grid-template-columns:190px 1fr; gap:8px 18px; margin:32px 0 0; }
@@ -81,11 +93,12 @@ footer { border-top:1px solid #d5e4de; padding:22px 0 40px; font-size:.95rem; }
 footer a { margin-left:14px; }
 
 @media (max-width:860px) {
-  .pond-grid, .story-grid, .atlas { grid-template-columns:minmax(0, 1fr); }
+  .pond-grid, .story-grid, .atlas, .also-grid { grid-template-columns:minmax(0, 1fr); }
   .atlas > img { order:-1; border-width:5px; }
   .path { display:grid; grid-template-columns:1fr 1fr; gap:0 14px; }
   .lineup li { width:calc((100% - 24px) / 3); } .lineup img { height:120px; }
   .facts { grid-template-columns:1fr 1fr; }
+  .shots { grid-template-columns:repeat(3, minmax(0, 1fr)); }
 }
 @media (max-width:520px) {
   nav { gap:0 16px; font-size:.97rem; }
